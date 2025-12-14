@@ -1,0 +1,8 @@
+{
+  "name": "微店通 - 简易微信商城",
+  "description": "一个模拟微信小程序体验的简易电商应用。包含店主管理、AI文案生成、商品分享及好友下单功能。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
